@@ -1,11 +1,14 @@
-[//]:(credits to vinn/eridan for template) 
-![](https://file.garden/ZSD6qQh9SRsD-dy3/dividers/test5.png)
-![](https://64.media.tumblr.com/e72aaa166a0e3972c5e22ab830a03888/4dfab8d748983fc1-6c/s640x960/bbbd5a10ee81f0fbef6bc8ec9ebe2b3d031afa9d.gifv) 
--> ***%#027efa% !~#ffff80; "Lyrics~!%%*** ***%#ffff80% !~#027efa; Lyrics~!%%*** ***%#027efa% !~#ffff80; Lyrics!" ~!%%*** <-
-![](https://files.catbox.moe/y20bca.png)
--> ![](https://i.postimg.cc/GmRqkDzv/c44f4f16.gif) %#027efa%***NAME!!***%% %lightblue%***PRO*** | !~*NOUNS*~!%% %#ffff80%➭%%  %white%**SEXUALITY**%% ![](https://files.catbox.moe/pscl1b.gif) <-
+<p align="center">
+  <img src="https://64.media.tumblr.com/e8b7db2b3d9cfd41ca1ea5b8827999d4/97efbaf8639557d9-97/s540x810/1002afc85e188f489242fd6defd1f895824bf085.gifv">
+</p>
+
+
+"Lyrics~!%%***Lyrics~!%%*** Lyrics!"
+
+-> ![](https://i.postimg.cc/GmRqkDzv/c44f4f16.gif) ***NAME!!*** ***PRO*** | !~*NOUNS*~!  **SEXUALITY**%% ![](https://files.catbox.moe/pscl1b.gif) <-
 -> %lightblue%info info info info%% <-
-![](https://64.media.tumblr.com/e72aaa166a0e3972c5e22ab830a03888/4dfab8d748983fc1-6c/s640x960/bbbd5a10ee81f0fbef6bc8ec9ebe2b3d031afa9d.gifv) 
--> ![](https://external-media.spacehey.net/media/s8873bg9_FPqd7aFwcnlyNP7QaJI1OE9Kj7nmhhMWCa4=/https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/cd6f4a62-6aaf-486a-93dc-530b77c7bb1c/d3eajdm-ba30aa01-b126-4d93-8659-14ca6e05a2da.png/v1/fill/w_99,h_56,q_80,strp/hs__john_egbert_stamp_by_janbearpig_d3eajdm-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NTYiLCJwYXRoIjoiXC9mXC9jZDZmNGE2Mi02YWFmLTQ4NmEtOTNkYy01MzBiNzdjN2JiMWNcL2QzZWFqZG0tYmEzMGFhMDEtYjEyNi00ZDkzLTg2NTktMTRjYTZlMDVhMmRhLnBuZyIsIndpZHRoIjoiPD05OSJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.q8oAF8YvRjEPvcOLt_vErPFZORs24rNQYijUVidrIHk) ![](https://external-media.spacehey.net/media/s71vCfzMvmLl4pohI2QwRooYp9asWprjhyHsup0t1n6Y=/https://blinkies.cafe/b/display/0122-hsbreath.gif) ![](https://external-media.spacehey.net/media/sF_3ubPsF1NeDTlq6vi8HiUVAVtwPRS4lPyINEICHQis=/https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0b97cb44-3d12-47b7-9921-40201cc5f4de/d4lpz3z-4f4b912d-0108-4dce-9653-d80e5891bc76.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzBiOTdjYjQ0LTNkMTItNDdiNy05OTIxLTQwMjAxY2M1ZjRkZVwvZDRscHozei00ZjRiOTEyZC0wMTA4LTRkY2UtOTY1My1kODBlNTg5MWJjNzYuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.9BIiyY7h5MAWryURqvNoIdfPEeh6z9K9F4MDBgnFdEE)<-
-![](https://file.garden/ZSD6qQh9SRsD-dy3/dividers/test6.png) 
--> %#027efa%[**Link One**]()%% %#ffff80%[***Link Two***]()%% %white%[*Link Three*]()%% <-
+<p align="center">
+  <img src="https://64.media.tumblr.com/e8b7db2b3d9cfd41ca1ea5b8827999d4/97efbaf8639557d9-97/s540x810/1002afc85e188f489242fd6defd1f895824bf085.gifv">
+</p>
+-> 
+[**Link One**] [***Link Two***] [*Link Three*]
